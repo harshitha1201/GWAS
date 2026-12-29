@@ -71,7 +71,7 @@ Both are established prostate cancer risk regions. A suggestive signal was also 
 ## Repository contents
 
 - `run_gwas.sh`: PLINK 2 commands
-- `analysis.ipynb`: Python code for the plots and results
+- `GWAS.ipynb`: Python code for the plots and results
 - `figures/`: plots
 
 ## Reference
