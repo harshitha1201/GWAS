@@ -42,9 +42,9 @@ The dataset was provided after these QC steps.
 
 PC1 separated South African from West African participants, and PC2 separated Senegalese participants from those in Ghana and Nigeria. Cases and controls overlapped across clusters.
 
-![PCA plot](<img width="1356" height="566" alt="image" src="https://github.com/user-attachments/assets/4a909eeb-8edb-4554-aac0-0a488bf30582" />
+![PCA plot](figures/PCA_plot.png
 )
-![Scree plot](<img width="740" height="567" alt="image" src="https://github.com/user-attachments/assets/6984db8f-8320-42fc-9630-fe8623523ed5" />
+![Scree plot](figures/scree_plot.png
 )
 
 ### Association results
@@ -59,7 +59,7 @@ The genomic inflation factor was 1.014, indicating minimal residual stratificati
 Both are established prostate cancer risk regions. A suggestive signal was also seen at 11q13.3 (rs11228580, OR = 1.29, p = 9.0e-7).
 
 ![Manhattan plot](figures/manhattan_plot.png)
-![QQ plot](figures/qq_plot.png)
+![QQ plot](figures/QQ_plot.png)
 
 ## Limitations
 
