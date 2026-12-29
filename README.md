@@ -32,7 +32,7 @@ The dataset was provided after these QC steps.
 1. **Phenotype preparation:** derived case/control status, study site and country from encoded sample identifiers.
 2. **LD pruning:** kept 519,441 autosomal SNPs (window 50, step 5, r2 < 0.2).
 3. **PCA:** calculated 10 principal components to assess population structure.
-4. **Association testing:** logistic regression on autosomal variants, adjusted for 10 principal components. Significance threshold: p < 5e-8.
+4. **Association testing:** logistic regression on 1,053,051 autosomal variants, adjusted for 10 principal components. Significance threshold: p < 5e-8.
 5. **Clumping:** grouped linked variants into signals (r2 = 0.1, 1 Mb window).
 6. **Visualization:** scree, PCA, QQ and Manhattan plots.
 
